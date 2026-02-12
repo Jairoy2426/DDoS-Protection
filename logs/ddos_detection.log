@@ -1,0 +1,156 @@
+2026-02-13 01:01:30 | INFO     | ============================================================
+2026-02-13 01:01:30 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:01:30 | INFO     | Monitoring interface: file:data/sample_logs.csv
+2026-02-13 01:01:30 | INFO     | ============================================================
+2026-02-13 01:01:30 | INFO     | Final partial window: 500 packets
+2026-02-13 01:01:30 | INFO     | ------------------------------------------------------------
+2026-02-13 01:01:30 | INFO     | SESSION SUMMARY
+2026-02-13 01:01:30 | INFO     |   Total Packets Analyzed: 500
+2026-02-13 01:01:30 | INFO     |   Alerts Generated: 0
+2026-02-13 01:01:30 | INFO     |   Unique Source IPs: 0
+2026-02-13 01:01:30 | INFO     |   Monitoring Duration: 0.02s
+2026-02-13 01:01:30 | INFO     | ------------------------------------------------------------
+2026-02-13 01:01:30 | INFO     | ============================================================
+2026-02-13 01:01:30 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:01:30 | INFO     | ============================================================
+2026-02-13 01:01:38 | INFO     | ============================================================
+2026-02-13 01:01:38 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:01:38 | INFO     | Monitoring interface: simulation
+2026-02-13 01:01:38 | INFO     | ============================================================
+2026-02-13 01:01:38 | INFO     | Attack simulation enabled - attack pattern will occur at 40-60% of duration
+2026-02-13 01:01:48 | WARNING  | [WARNING] HIGH_TRAFFIC_RATE | Source: multiple | Elevated traffic rate: 658 pps | Metrics: rate=657.8658954285165, threshold=500
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.2 | Critical traffic from 203.0.113.2: 543 packets | Metrics: packets=543, rate=273.0690239614177
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.2 | SYN flood detected from 203.0.113.2: 100.0% SYN | Metrics: syn_count=357, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.7 | Critical traffic from 203.0.113.7: 613 packets | Metrics: packets=613, rate=308.27129224373675
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.7 | SYN flood detected from 203.0.113.7: 100.0% SYN | Metrics: syn_count=409, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.6 | Critical traffic from 203.0.113.6: 593 packets | Metrics: packets=593, rate=298.2135013059313
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.6 | SYN flood detected from 203.0.113.6: 100.0% SYN | Metrics: syn_count=402, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.3 | Critical traffic from 203.0.113.3: 596 packets | Metrics: packets=596, rate=299.72216994660215
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.3 | SYN flood detected from 203.0.113.3: 100.0% SYN | Metrics: syn_count=389, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.9 | Critical traffic from 203.0.113.9: 543 packets | Metrics: packets=543, rate=273.0690239614177
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.9 | SYN flood detected from 203.0.113.9: 100.0% SYN | Metrics: syn_count=349, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.10 | Critical traffic from 203.0.113.10: 584 packets | Metrics: packets=584, rate=295.2127930541386
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.10 | SYN flood detected from 203.0.113.10: 100.0% SYN | Metrics: syn_count=393, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.4 | Critical traffic from 203.0.113.4: 572 packets | Metrics: packets=572, rate=287.6528208212356
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.4 | SYN flood detected from 203.0.113.4: 100.0% SYN | Metrics: syn_count=387, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.1 | Critical traffic from 203.0.113.1: 616 packets | Metrics: packets=616, rate=309.77996088440756
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.1 | SYN flood detected from 203.0.113.1: 100.0% SYN | Metrics: syn_count=413, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.8 | Critical traffic from 203.0.113.8: 581 packets | Metrics: packets=581, rate=292.17882674324807
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.8 | SYN flood detected from 203.0.113.8: 100.0% SYN | Metrics: syn_count=365, syn_ratio=1.0
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] HIGH_IP_TRAFFIC | Source: 203.0.113.5 | Critical traffic from 203.0.113.5: 571 packets | Metrics: packets=571, rate=287.1499312743453
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] SYN_FLOOD | Source: 203.0.113.5 | SYN flood detected from 203.0.113.5: 100.0% SYN | Metrics: syn_count=361, syn_ratio=1.0
+2026-02-13 01:01:48 | WARNING  | [WARNING] ICMP_FLOOD | Source: multiple | Elevated ICMP traffic: 122 pps | Metrics: icmp_rate=121.87515600719782
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.2 | IP 203.0.113.2 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.7 | IP 203.0.113.7 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.6 | IP 203.0.113.6 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.3 | IP 203.0.113.3 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.9 | IP 203.0.113.9 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.10 | IP 203.0.113.10 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.4 | IP 203.0.113.4 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.1 | IP 203.0.113.1 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.8 | IP 203.0.113.8 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | CRITICAL | 🚨 [CRITICAL] BLOCK_RECOMMENDED | Source: 203.0.113.5 | IP 203.0.113.5 recommended for blocking (strikes: 5) | Metrics: strikes=5
+2026-02-13 01:01:48 | INFO     | Baseline learning: 30 more windows needed
+2026-02-13 01:01:58 | INFO     | ------------------------------------------------------------
+2026-02-13 01:01:58 | INFO     | SESSION SUMMARY
+2026-02-13 01:01:58 | INFO     |   Total Packets Analyzed: 13133
+2026-02-13 01:01:58 | INFO     |   Alerts Generated: 22
+2026-02-13 01:01:58 | INFO     |   Unique Source IPs: 10
+2026-02-13 01:01:58 | INFO     |   Monitoring Duration: 20.00s
+2026-02-13 01:01:58 | INFO     | ------------------------------------------------------------
+2026-02-13 01:01:58 | INFO     | IPs recommended for blocking: 203.0.113.1, 203.0.113.4, 203.0.113.5, 203.0.113.7, 203.0.113.10, 203.0.113.2, 203.0.113.3, 203.0.113.8, 203.0.113.9, 203.0.113.6
+2026-02-13 01:01:58 | INFO     | Total attack events detected: 22
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0001: HIGH_TRAFFIC_RATE (severity: WARNING, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0002: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 543)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0003: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0004: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 613)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0005: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0006: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 593)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0007: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0008: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 596)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0009: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0010: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 543)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0011: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0012: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 584)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0013: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0014: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 572)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0015: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0016: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 616)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0017: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0018: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 581)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0019: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0020: HIGH_IP_TRAFFIC (severity: CRITICAL, packets: 571)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0021: SYN_FLOOD (severity: CRITICAL, packets: 0)
+2026-02-13 01:01:58 | INFO     |   - EVT-20260213010148-0022: ICMP_FLOOD (severity: WARNING, packets: 0)
+2026-02-13 01:01:58 | INFO     | ============================================================
+2026-02-13 01:01:58 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:01:58 | INFO     | ============================================================
+2026-02-13 01:02:46 | INFO     | ============================================================
+2026-02-13 01:02:46 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:02:46 | INFO     | Monitoring interface: simulation
+2026-02-13 01:02:46 | INFO     | ============================================================
+2026-02-13 01:02:56 | DEBUG    | Window summary: 961 packets, 96.0 pps, 50 unique IPs
+2026-02-13 01:02:56 | INFO     | Baseline learning: 30 more windows needed
+2026-02-13 01:03:06 | INFO     | ------------------------------------------------------------
+2026-02-13 01:03:06 | INFO     | SESSION SUMMARY
+2026-02-13 01:03:06 | INFO     |   Total Packets Analyzed: 1920
+2026-02-13 01:03:06 | INFO     |   Alerts Generated: 0
+2026-02-13 01:03:06 | INFO     |   Unique Source IPs: 0
+2026-02-13 01:03:06 | INFO     |   Monitoring Duration: 20.01s
+2026-02-13 01:03:06 | INFO     | ------------------------------------------------------------
+2026-02-13 01:03:06 | INFO     | ============================================================
+2026-02-13 01:03:06 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:03:06 | INFO     | ============================================================
+2026-02-13 01:04:25 | INFO     | ============================================================
+2026-02-13 01:04:25 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:04:25 | INFO     | Monitoring interface: file:data/sample_logs.csv
+2026-02-13 01:04:25 | INFO     | ============================================================
+2026-02-13 01:04:25 | INFO     | Final partial window: 500 packets
+2026-02-13 01:04:25 | INFO     | ------------------------------------------------------------
+2026-02-13 01:04:25 | INFO     | SESSION SUMMARY
+2026-02-13 01:04:25 | INFO     |   Total Packets Analyzed: 500
+2026-02-13 01:04:25 | INFO     |   Alerts Generated: 0
+2026-02-13 01:04:25 | INFO     |   Unique Source IPs: 0
+2026-02-13 01:04:25 | INFO     |   Monitoring Duration: 0.01s
+2026-02-13 01:04:25 | INFO     | ------------------------------------------------------------
+2026-02-13 01:04:25 | INFO     | ============================================================
+2026-02-13 01:04:25 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:04:25 | INFO     | ============================================================
+2026-02-13 01:04:35 | INFO     | ============================================================
+2026-02-13 01:04:35 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:04:35 | INFO     | Monitoring interface: simulation
+2026-02-13 01:04:35 | INFO     | ============================================================
+2026-02-13 01:04:45 | DEBUG    | Window summary: 959 packets, 95.9 pps, 50 unique IPs
+2026-02-13 01:04:45 | INFO     | Baseline learning: 30 more windows needed
+2026-02-13 01:04:55 | DEBUG    | Window summary: 960 packets, 95.9 pps, 50 unique IPs
+2026-02-13 01:04:55 | INFO     | Baseline learning: 30 more windows needed
+2026-02-13 01:05:05 | DEBUG    | Window summary: 958 packets, 95.8 pps, 50 unique IPs
+2026-02-13 01:05:05 | INFO     | Baseline learning: 27 more windows needed
+2026-02-13 01:05:15 | DEBUG    | Window summary: 961 packets, 96.1 pps, 50 unique IPs
+2026-02-13 01:05:15 | INFO     | Baseline learning: 26 more windows needed
+2026-02-13 01:05:25 | DEBUG    | Window summary: 954 packets, 95.3 pps, 50 unique IPs
+2026-02-13 01:05:25 | INFO     | Baseline learning: 25 more windows needed
+2026-02-13 01:05:35 | INFO     | ------------------------------------------------------------
+2026-02-13 01:05:35 | INFO     | SESSION SUMMARY
+2026-02-13 01:05:35 | INFO     |   Total Packets Analyzed: 5736
+2026-02-13 01:05:35 | INFO     |   Alerts Generated: 0
+2026-02-13 01:05:35 | INFO     |   Unique Source IPs: 0
+2026-02-13 01:05:35 | INFO     |   Monitoring Duration: 60.01s
+2026-02-13 01:05:35 | INFO     | ------------------------------------------------------------
+2026-02-13 01:05:35 | INFO     | ============================================================
+2026-02-13 01:05:35 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:05:35 | INFO     | ============================================================
+2026-02-13 01:09:42 | INFO     | ============================================================
+2026-02-13 01:09:42 | INFO     | DDoS DETECTION SYSTEM STARTED
+2026-02-13 01:09:42 | INFO     | Monitoring interface: simulation
+2026-02-13 01:09:42 | INFO     | ============================================================
+2026-02-13 01:09:47 | INFO     | ------------------------------------------------------------
+2026-02-13 01:09:47 | INFO     | SESSION SUMMARY
+2026-02-13 01:09:47 | INFO     |   Total Packets Analyzed: 481
+2026-02-13 01:09:47 | INFO     |   Alerts Generated: 0
+2026-02-13 01:09:47 | INFO     |   Unique Source IPs: 0
+2026-02-13 01:09:47 | INFO     |   Monitoring Duration: 5.00s
+2026-02-13 01:09:47 | INFO     | ------------------------------------------------------------
+2026-02-13 01:09:47 | INFO     | ============================================================
+2026-02-13 01:09:47 | INFO     | DDoS DETECTION SYSTEM STOPPED | Reason: Monitoring session ended
+2026-02-13 01:09:47 | INFO     | ============================================================
